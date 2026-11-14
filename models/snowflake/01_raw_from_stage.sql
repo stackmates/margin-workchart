@@ -1,0 +1,43 @@
+-- Snowflake equivalent of the DuckDB raw layer.
+-- Not executed by the local Rust runner. Create a stage, COPY INTO VARCHAR tables,
+-- then the 02_normalize and later views can run with almost the same SQL
+-- (replace DuckDB macros with Snowflake TRY_TO_DATE / TRY_TO_DECIMAL and REGEXP_REPLACE;
+-- replace DATE_DIFF('day', a, b) with DATEDIFF('day', a, b)).
+--
+-- Keep every raw table all-VARCHAR. Cleaning starts at the normalise views, not at COPY.
+--
+-- CREATE OR REPLACE STAGE mw_example_stage
+--   FILE_FORMAT = (TYPE = CSV SKIP_HEADER = 1 FIELD_OPTIONALLY_ENCLOSED_BY = '"');
+-- PUT file://data/example/raw/appointments_export.csv @mw_example_stage;
+-- PUT file://data/example/raw/charges_export.csv @mw_example_stage;
+-- PUT file://data/example/raw/clients.csv @mw_example_stage;
+-- PUT file://data/example/raw/practitioners.csv @mw_example_stage;
+-- PUT file://data/example/raw/conditions.csv @mw_example_stage;
+-- PUT file://data/example/raw/xero_invoices.csv @mw_example_stage;
+--
+-- CREATE OR REPLACE TABLE raw_appointments (
+--   "Appt #" VARCHAR, "Client Code" VARCHAR, "Practitioner" VARCHAR, "Service" VARCHAR,
+--   "Date" VARCHAR, "Status" VARCHAR, "Minutes" VARCHAR, "Condition #" VARCHAR,
+--   "Booked How" VARCHAR, "Notes" VARCHAR,
+--   _source_file VARCHAR, _ingested_at VARCHAR, _row_hash VARCHAR
+-- );
+-- COPY INTO raw_appointments (
+--   "Appt #", "Client Code", "Practitioner", "Service", "Date", "Status",
+--   "Minutes", "Condition #", "Booked How", "Notes"
+-- )
+-- FROM @mw_example_stage/appointments_export.csv;
+-- UPDATE raw_appointments
+--    SET _source_file = 'appointments_export.csv',
+--        _ingested_at = CURRENT_TIMESTAMP()::STRING,
+--        _row_hash = MD5(CONCAT_WS('|', "Appt #", "Client Code", "Date", "Status"));
+--
+-- Repeat COPY INTO for raw_charges, raw_clients, raw_practitioners, raw_conditions,
+-- raw_invoices (xero_invoices.csv). Then create the 02_normalize views.
+--
+-- Snowflake date helper (inline in place of parse_messy_date):
+--   COALESCE(
+--     TRY_TO_DATE(TRIM(s), 'DD/MM/YY'),
+--     TRY_TO_DATE(TRIM(s), 'DD/MM/YYYY'),
+--     TRY_TO_DATE(TRIM(s), 'YYYY-MM-DD'),
+--     TRY_TO_DATE(TRIM(s), 'DD MON YYYY')
+--   )

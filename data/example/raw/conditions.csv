@@ -1,0 +1,21 @@
+Condition #,Client Code,Condition,Start,Discharged,Discharge Date,Goal
+CN-201,C-041,Shoulder impingement,2/10/26,Yes,28/10/26,Raise arm without pain
+CN-202,C-042,Low back pain,3/10/26,Yes,30/10/26,Return to work
+CN-203,C-043,Ankle sprain,4/10/26,No,,Run 5km
+CN-204,C-044,Neck pain,5/10/26,Yes,29/10/26,Sleep through the night
+CN-205,C-045,Knee ACC,6/10/26,No,,Walk unaided
+CN-206,C-046,Postnatal core,7/10/26,No,,Return to running
+CN-207,C-047,Sciatica,8/10/26,No,,Sit 1 hour
+CN-208,C-048,Hip OA,9/10/26,Yes,2/11/26,Walk 30 min
+CN-209,C-049,Tennis elbow,10/10/26,No,,Lift without pain
+CN-210,C-050,Migraine-related neck,11/10/26,Yes,1/11/26,Fewer headaches
+CN-211,C-051,Hamstring strain,12/10/26,No,,Return to sport
+CN-212,C-052,Wrist pain,13/10/26,Yes,31/10/26,Type a full day
+CN-213,C-053,ACL rehab ACC,14/10/26,No,,Walk unaided
+CN-214,C-054,Stress / tension,15/10/26,No,,Weekly pilates
+CN-215,C-055,Intra: shoulder from C-041,16/10/26,No,,Throw again
+CN-216,C-056,Plantar fasciitis,17/10/26,No,,Morning walk
+CN-217,C-057,Rotator cuff,18/10/26,No,,Sleep on side
+CN-218,C-058,Thoracic stiffness,19/10/26,Yes,3/11/26,Desk work 4 hours
+CN-219,C-059,Shoulder ACC,20/10/26,No,,Return to work
+CN-220,C-060,Knee OA,21/10/26,No,,Stairs without pain

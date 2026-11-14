@@ -1,0 +1,16 @@
+case_id,measure,value,unit,target,better
+person-acl-owen,Pain VAS,6, /10,3,lower
+person-acl-owen,KOOS-ADL,52,score,70,higher
+person-acl-owen,Walk unaided,0,yes=1,1,higher
+person-shoulder-sam,Pain VAS,1, /10,2,lower
+person-shoulder-sam,Raise arm without pain,1,yes=1,1,higher
+person-sciatica-tane,Pain VAS,7, /10,3,lower
+person-sciatica-tane,Sit minutes,15,min,60,higher
+person-core-elena,Pain VAS,4, /10,3,lower
+person-core-elena,Walk-run started,0,yes=1,1,higher
+practice-uncharged,Uncharged completed,23,appts,0,lower
+practice-uncharged,Recoverable revenue,2365,NZD,0,lower
+practice-why-new-clients,New clients,20,people,45,higher
+practice-classes,Class contribution,-10,NZD,0,higher
+practice-debt,Debt % of revenue,28.1,%,15,lower
+practice-debt,Debt over 30 days,310,NZD,0,lower

@@ -1,0 +1,55 @@
+case_id,step,due,status,notes
+person-acl-owen,Restore full extension and a quiet knee,28/10/26,done,Reached in the first two attended sessions. SYNTHETIC.
+person-acl-owen,Quadriceps strength 80% of the other side,6/11/26,missed,DNA on 4 Nov — the strength session did not happen. SYNTHETIC.
+person-acl-owen,Walk unaided,13/11/26,missed,Goal date is the as-of date; still not walking unaided. SYNTHETIC.
+person-acl-owen,Straight-line run,4/12/26,planned,Future milestone. SYNTHETIC.
+person-acl-owen,Return to sport,18/12/26,planned,The longer-range goal. SYNTHETIC.
+person-shoulder-sam,Settle painful arc,16/10/26,done,SYNTHETIC.
+person-shoulder-sam,Load through range,23/10/26,done,SYNTHETIC.
+person-shoulder-sam,Raise arm without pain and discharge,28/10/26,done,Discharged 28 Oct. SYNTHETIC.
+person-sciatica-tane,Clear the hip and lumbar differential,12/10/26,missed,Exam left incomplete. SYNTHETIC.
+person-sciatica-tane,Sit 30 minutes,30/10/26,missed,No progress recorded. SYNTHETIC.
+person-sciatica-tane,Sit 1 hour,13/11/26,missed,Goal missed. SYNTHETIC.
+person-core-elena,Assess and prescribe graded core,14/10/26,missed,Massage package booked instead. SYNTHETIC.
+person-core-elena,Walk-run week 1,30/10/26,missed,Not started. SYNTHETIC.
+person-core-elena,Walk-run week 3,13/11/26,missed,Not started. SYNTHETIC.
+practice-uncharged,Name the pre-flight owner,20/10/26,done,Practice manager named. SYNTHETIC.
+practice-uncharged,Close Monday with an empty uncharged list,27/10/26,missed,List not emptied. SYNTHETIC.
+practice-uncharged,Close the next four weekdays empty,3/11/26,missed,Skipped. SYNTHETIC.
+practice-uncharged,First clean week,10/11/26,missed,Never achieved. SYNTHETIC.
+practice-uncharged,Zero uncharged as of 13 Nov,13/11/26,missed,List still has uncharged completed visits. SYNTHETIC.
+practice-why-new-clients,Review Why-choose-us completeness,20/10/26,missed,Not done. SYNTHETIC.
+practice-why-new-clients,Raise advertising spend,27/10/26,done,The wrong step was the one that was followed. SYNTHETIC.
+practice-why-new-clients,Charge pre-flight on new-client first visits,3/11/26,missed,Not done. SYNTHETIC.
+practice-why-new-clients,New-client target review,13/11/26,missed,Still below target. SYNTHETIC.
+practice-classes,Confirm class labour vs fee,20/10/26,done,Loss confirmed. SYNTHETIC.
+practice-classes,Offer discounted packages,27/10/26,done,Wrong protocol executed. SYNTHETIC.
+practice-classes,Reprice or re-roster classes,13/11/26,missed,Not done. SYNTHETIC.
+practice-debt,Publish the daily AR list,16/10/26,done,SYNTHETIC.
+practice-debt,Daily collection 16–31 Oct,31/10/26,missed,Most days skipped. SYNTHETIC.
+practice-debt,Daily collection 1–13 Nov,13/11/26,missed,Most days skipped. SYNTHETIC.
+practice-debt,Clear invoices over 30 days,13/11/26,missed,INV-508 and INV-511 still open. SYNTHETIC.
+practice-debt,Bring debt % of revenue to target,13/11/26,missed,Still above target. SYNTHETIC.
+practice-debt,Mid-period review,30/10/26,missed,SYNTHETIC.
+practice-debt,Owner stand-up,6/11/26,done,One stand-up was held. SYNTHETIC.
+practice-debt,Final as-of review,13/11/26,missed,SYNTHETIC.
+practice-dna,Name a day-before confirm owner,20/10/26,done,Practice manager named. SYNTHETIC.
+practice-dna,Confirm the next week of bookings,27/10/26,missed,Not completed. SYNTHETIC.
+practice-dna,Confirm the following week,3/11/26,missed,Not completed. SYNTHETIC.
+practice-dna,DNA list at the as-of date,13/11/26,missed,DNA and late cancels remain. SYNTHETIC.
+practice-wages,Publish wages % against the 45% target,20/10/26,done,The finance tile is visible. SYNTHETIC.
+practice-wages,Empty the uncharged list (moves the wage share),3/11/26,missed,Uncharged completed visits remain. SYNTHETIC.
+practice-wages,Roster review against charged revenue,13/11/26,missed,Not completed. SYNTHETIC.
+practice-incomplete,Same-day exam close named,20/10/26,missed,Not adopted. SYNTHETIC.
+practice-incomplete,Action-list review before close,3/11/26,missed,Not completed. SYNTHETIC.
+practice-incomplete,Incomplete list empty,13/11/26,missed,Incomplete exams remain. SYNTHETIC.
+practice-not-discharged,Publish the open-conditions list,20/10/26,done,SYNTHETIC.
+practice-not-discharged,Action-list of providers with open discharges,3/11/26,missed,Not finished. SYNTHETIC.
+practice-not-discharged,Ready discharges closed,13/11/26,missed,Open conditions remain. SYNTHETIC.
+practice-not-seen,Publish the not-seen list,27/10/26,missed,SYNTHETIC.
+practice-not-seen,Recall complete,13/11/26,missed,Clients not seen remain. SYNTHETIC.
+practice-without-conditions,Close-of-day condition check named,27/10/26,missed,SYNTHETIC.
+practice-without-conditions,Without-conditions list empty,13/11/26,missed,SYNTHETIC.
+practice-intra,Prompt at successful discharge named,27/10/26,missed,SYNTHETIC.
+practice-intra,Prompt in use,6/11/26,missed,SYNTHETIC.
+practice-intra,Intra count at target,13/11/26,missed,Still below target. SYNTHETIC.

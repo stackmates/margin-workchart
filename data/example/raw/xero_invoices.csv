@@ -1,0 +1,13 @@
+Inv No,Client Code,Date Raised,Amount (ex GST),Paid On,Status,Notes
+INV-501,C-041,9/10/26,$450.00,16/10/26,Paid,
+INV-502,C-042,10/10/26,415,24/10/26,Paid,
+INV-503,C-044,12/10/26,$360.00,26/10/26,Paid,
+INV-504,C-048,16/10/26,515,2/11/26,Paid,
+INV-505,C-050,18/10/26,$385.00,1/11/26,Paid,
+INV-506,C-052,20/10/26,255,3/11/26,Paid,
+INV-507,C-058,26/10/26,205,,Open,SYNTHETIC unpaid < 30d if 'today' is 13 Nov? 26 Oct to 13 Nov = 18 days
+INV-508,C-046,8/10/26,$160.00,,Open,over 30 days — SYNTHETIC
+INV-509,C-054,22/10/26,270,,Open,under 30
+INV-510,C-055,23/10/26,$225.00,,Open,under 30
+INV-511,C-045,8/10/26,$150.00,,Open,"ACC-related, over 30 — SYNTHETIC"
+INV-512,C-053,21/10/26,150,,Open,"over? 21 Oct + 30 = 20 Nov, under 30 on 13 Nov"
