@@ -1,6 +1,6 @@
 # Board-to-model map
 
-Source: the [better-practice-analysis](https://www.figma.com/board/XuJ11nhurRFA6eXynHn5fa/better-practice-analysis) FigJam board, read on 13 Nov 2026 (NZDT). The board was used as a model only and was not edited.
+Source: the Better Practice analysis model (13 Nov 2026, NZDT).
 
 The board is a Better Practice (allied-health clinic) analysis system. The engine models **that** domain, not a print shop.
 

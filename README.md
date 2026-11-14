@@ -6,7 +6,7 @@
 
 This is a local tool with a web front end. It is not a customer engagement and is not connected to a live Gensolve or Xero system. The bundled practice is a **synthetic example** — Harbour Physio (EXAMPLE) — and is not a real clinic.
 
-It is modelled on the [better-practice-analysis](https://www.figma.com/board/XuJ11nhurRFA6eXynHn5fa/better-practice-analysis) FigJam board (read-only). The board-to-model map, with node ids, is in [docs/board-model.md](docs/board-model.md).
+The data model and how it maps to the Better Practice analysis is in [docs/board-model.md](docs/board-model.md).
 
 This repository is the clinic workchart. An earlier Python print-shop prototype is a separate local tree and is not included here.
 
