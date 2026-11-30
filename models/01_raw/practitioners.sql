@@ -13,6 +13,7 @@ FROM read_csv(
     'Role': 'VARCHAR',
     'Discipline': 'VARCHAR',
     'Hourly Cost NZD': 'VARCHAR',
-    'Charge Out': 'VARCHAR'
+    'Charge Out': 'VARCHAR',
+    'Home Site': 'VARCHAR'
   }
 );

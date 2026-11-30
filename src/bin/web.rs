@@ -26,6 +26,11 @@ struct Q {
     flag: Option<String>,
     check: Option<String>,
     view: Option<String>,
+    /// Roll-ups: place level, service level, and "level:value" slices.
+    place: Option<String>,
+    service: Option<String>,
+    pf: Option<String>,
+    sf: Option<String>,
 }
 
 #[tokio::main]
@@ -42,6 +47,7 @@ async fn main() {
         .route("/analytical", get(analytical))
         .route("/tactical", get(tactical))
         .route("/strategic", get(strategic))
+        .route("/rollups", get(rollups))
         .route("/about", get(about))
         .route("/reset", post(reset))
         .route("/upload", post(upload))
@@ -77,6 +83,11 @@ async fn tactical(State(app): State<Arc<App>>, Query(q): Query<Q>) -> Html<Strin
 async fn strategic(State(app): State<Arc<App>>, Query(q): Query<Q>) -> Html<String> {
     let r = app.report.lock().unwrap();
     Html(render_strategic(&r, &q))
+}
+
+async fn rollups(State(app): State<Arc<App>>, Query(q): Query<Q>) -> Html<String> {
+    let r = app.report.lock().unwrap();
+    Html(render_rollups(&r, &q))
 }
 
 async fn about(State(app): State<Arc<App>>) -> Html<String> {
@@ -212,6 +223,7 @@ enum Page {
     Analytical,
     Tactical,
     Strategic,
+    Rollups,
     About,
 }
 
@@ -223,6 +235,7 @@ impl Page {
             Page::Analytical => "/analytical",
             Page::Tactical => "/tactical",
             Page::Strategic => "/strategic",
+            Page::Rollups => "/rollups",
             Page::About => "/about",
         }
     }
@@ -233,6 +246,7 @@ impl Page {
             Page::Analytical => "Analytical",
             Page::Tactical => "Tactical",
             Page::Strategic => "Strategic",
+            Page::Rollups => "Place × service",
             Page::About => "About",
         }
     }
@@ -378,13 +392,14 @@ fn render_nav(page: Page, person: &str, practice: &str, view: View) -> String {
         Page::Analytical,
         Page::Tactical,
         Page::Strategic,
+        Page::Rollups,
         Page::About,
     ];
     let links: String = items
         .iter()
         .map(|p| {
             let on = if *p == page { " on" } else { "" };
-            let href = if *p == Page::About || *p == Page::Landing {
+            let href = if *p == Page::About || *p == Page::Landing || *p == Page::Rollups {
                 p.path().to_string()
             } else {
                 qs(p.path(), person, practice, view, "")
@@ -401,7 +416,7 @@ fn render_nav(page: Page, person: &str, practice: &str, view: View) -> String {
 }
 
 fn render_perspective(page: Page, person: &str, practice: &str, view: View) -> String {
-    if page == Page::Landing || page == Page::About {
+    if page == Page::Landing || page == Page::About || page == Page::Rollups {
         return String::new();
     }
     let client = if view == View::Client { " on" } else { "" };
@@ -540,6 +555,9 @@ a { color:var(--navy); }
 .goal-grid p { margin:2px 0 0; }
 table.ev { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
 table.ev th, table.ev td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+td.num { text-align:right; font-variant-numeric:tabular-nums; }
+.bad { color:#b42318; font-weight:600; }
+.tbl { overflow-x:auto; }
 table.ev th { font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
 .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:20px 0; }
 .panel h2 { margin:0 0 6px; font-size:18px; }
@@ -1797,6 +1815,182 @@ fn render_about(r: &Report) -> String {
         "About · Harbour Physio (EXAMPLE)",
         "How the extracts become decisions. The dashboards themselves do not explain the data source.",
         Page::About,
+        "",
+        "",
+        View::Business,
+        &body,
+    )
+}
+
+// ---- Place × service roll-ups -------------------------------------------------------
+
+use margin_workchart::rollup::{cube, FlagReason, PlaceLevel, ServiceLevel, Slice};
+
+fn rollup_href(place: PlaceLevel, service: ServiceLevel, slice: &Slice) -> String {
+    let mut s = format!("/rollups?place={}&service={}", place.as_str(), service.as_str());
+    if let Some((l, v)) = &slice.place {
+        s.push_str(&format!("&pf={}", urlenc(&format!("{}:{}", l.as_str(), v))));
+    }
+    if let Some((l, v)) = &slice.service {
+        s.push_str(&format!("&sf={}", urlenc(&format!("{}:{}", l.as_str(), v))));
+    }
+    s
+}
+
+fn render_rollups(r: &Report, q: &Q) -> String {
+    let place = q.place.as_deref().and_then(PlaceLevel::parse).unwrap_or(PlaceLevel::Country);
+    let service = q.service.as_deref().and_then(ServiceLevel::parse).unwrap_or(ServiceLevel::Domain);
+    let slice = Slice {
+        place: q.pf.as_deref().and_then(|x| {
+            let (l, v) = x.split_once(':')?;
+            Some((PlaceLevel::parse(l)?, v.to_string()))
+        }),
+        service: q.sf.as_deref().and_then(|x| {
+            let (l, v) = x.split_once(':')?;
+            Some((ServiceLevel::parse(l)?, v.to_string()))
+        }),
+    };
+    let c = cube(&r.star, place, service, &slice);
+
+    let level_links = |is_place: bool| -> String {
+        if is_place {
+            PlaceLevel::ALL
+                .iter()
+                .map(|l| {
+                    let on = if *l == place { " on" } else { "" };
+                    format!(r#"<a class="pv{on}" href="{h}">{t}</a>"#, h = esc(&rollup_href(*l, service, &slice)), t = l.as_str())
+                })
+                .collect()
+        } else {
+            ServiceLevel::ALL
+                .iter()
+                .map(|l| {
+                    let on = if *l == service { " on" } else { "" };
+                    format!(r#"<a class="pv{on}" href="{h}">{t}</a>"#, h = esc(&rollup_href(place, *l, &slice)), t = l.as_str())
+                })
+                .collect()
+        }
+    };
+
+    let mut crumbs = Vec::new();
+    if let Some((l, v)) = &slice.place {
+        crumbs.push(format!("{} = {}", l.as_str(), esc(v)));
+    }
+    if let Some((l, v)) = &slice.service {
+        crumbs.push(format!("{} = {}", l.as_str(), esc(v)));
+    }
+    let crumb = if crumbs.is_empty() {
+        "Whole practice".to_string()
+    } else {
+        format!(
+            r#"Slice: {} · <a href="{}">clear</a>"#,
+            crumbs.join(" and "),
+            esc(&rollup_href(place, service, &Slice::default()))
+        )
+    };
+
+    let row_html = |x: &margin_workchart::rollup::CubeRow, total: bool| -> String {
+        let place_cell = if total {
+            "<strong>Total</strong>".to_string()
+        } else if let Some(down) = place.below() {
+            let s2 = Slice { place: Some((place, x.place.clone())), service: slice.service.clone() };
+            format!(r#"<a href="{}">{}</a>"#, esc(&rollup_href(down, service, &s2)), esc(&x.place))
+        } else {
+            esc(&x.place)
+        };
+        let svc_cell = if total {
+            String::new()
+        } else if let Some(down) = service.below() {
+            let sl = if service == ServiceLevel::All { slice.service.clone() } else { Some((service, x.service.clone())) };
+            let s2 = Slice { place: slice.place.clone(), service: sl };
+            format!(r#"<a href="{}">{}</a>"#, esc(&rollup_href(place, down, &s2)), esc(&x.service))
+        } else {
+            esc(&x.service)
+        };
+        let flag = if x.capability_flags > 0 { format!(r#"<span class="bad">{}</span>"#, x.capability_flags) } else { "0".into() };
+        format!(
+            "<tr><td>{place_cell}</td><td>{svc_cell}</td><td class=num>{rev}</td><td class=num>{lab}</td><td class=num>{con}</td><td class=num>{bk}</td><td class=num>{cp}</td><td class=num>{un} ({unf})</td><td class=num>{dna}</td><td class=num>{flag}</td></tr>",
+            rev = fmt_nzd(x.revenue_cents),
+            lab = fmt_nzd(x.labour_cost_cents),
+            con = fmt_nzd(x.contribution_cents),
+            bk = x.booked,
+            cp = x.completed,
+            un = x.uncharged_completed,
+            unf = fmt_nzd(x.uncharged_fee_cents),
+            dna = x.dna,
+        )
+    };
+    let rows: String = c.rows.iter().map(|x| row_html(x, false)).collect::<String>() + &row_html(&c.total, true);
+
+    let cap = &r.capability;
+    let matrix = if !cap.recorded {
+        "<p>No practitioner_skills.csv supplied, so capability is not checked.</p>".to_string()
+    } else {
+        let head: String = cap.services.iter().map(|s| format!("<th>{}</th>", esc(s))).collect();
+        let body: String = cap
+            .practitioners
+            .iter()
+            .zip(&cap.levels)
+            .map(|(p, lv)| {
+                let cells: String = lv
+                    .iter()
+                    .map(|l| match l {
+                        Some(v) if *v >= cap.capable_level => format!("<td class=num>{v}</td>"),
+                        Some(v) => format!(r#"<td class="num bad">{v}</td>"#),
+                        None => "<td class=num>·</td>".into(),
+                    })
+                    .collect();
+                format!("<tr><td>{}</td>{cells}</tr>", esc(p))
+            })
+            .collect();
+        let flags: String = cap
+            .flags
+            .iter()
+            .map(|f| {
+                let why = match f.reason {
+                    FlagReason::BelowLevel => format!("recorded at level {}, below {}", f.level.unwrap_or(0), cap.capable_level),
+                    FlagReason::NotRecorded => "no skill recorded for this service".into(),
+                };
+                format!(
+                    "<li>{} · {} delivered {} at {} ({}): {}</li>",
+                    esc(&f.appt_id), esc(&f.practitioner_key), esc(&f.service_key), esc(&f.site_key), esc(&f.status), why
+                )
+            })
+            .collect();
+        format!(
+            r#"<div class="tbl"><table class="ev"><thead><tr><th>Practitioner</th>{head}</tr></thead><tbody>{body}</tbody></table></div>
+<p>Levels use the META - SKILLS 0–6 scale; {lvl} or above counts as able to deliver. A dot means not recorded.</p>
+<h3>Bookings outside capability ({n})</h3><ul>{flags}</ul>"#,
+            lvl = cap.capable_level,
+            n = cap.flags.len(),
+        )
+    };
+
+    let body = format!(
+        r###"<section class="panel">
+<h2>Revenue by place and service</h2>
+<p>Place rolls up practitioner → site → town → region → country. Service rolls up service → modality → domain. Click a row to drill one level down; every view adds back to the practice total.</p>
+<div class="pview" aria-label="Place level">Place: {pl}</div>
+<div class="pview" aria-label="Service level">Service: {sl}</div>
+<p>{crumb}</p>
+<div class="tbl"><table class="ev">
+<thead><tr><th>{pn}</th><th>{sn}</th><th>Revenue</th><th>Labour</th><th>Contribution</th><th>Booked</th><th>Completed</th><th>Uncharged (fee)</th><th>DNA</th><th>Capability flags</th></tr></thead>
+<tbody>{rows}</tbody></table></div>
+<p class="note">Example amounts are all NZD, including the Australian site. Real multi-country data needs each charge converted at its date before roll-up.</p>
+</section>
+<section class="panel">
+<h2>Who can deliver what</h2>
+{matrix}
+</section>"###,
+        pl = level_links(true),
+        sl = level_links(false),
+        pn = place.as_str(),
+        sn = service.as_str(),
+    );
+    shell(
+        "Place × service · Better Practice",
+        "Revenue, labour and leaks rolled up by place and by service, with provider capability",
+        Page::Rollups,
         "",
         "",
         View::Business,

@@ -27,6 +27,7 @@ FROM read_csv(
     'Minutes': 'VARCHAR',
     'Condition #': 'VARCHAR',
     'Booked How': 'VARCHAR',
-    'Notes': 'VARCHAR'
+    'Notes': 'VARCHAR',
+    'Site': 'VARCHAR'
   }
 );

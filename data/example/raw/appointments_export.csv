@@ -1,85 +1,85 @@
-Appt #,Client Code,Practitioner,Service,Date,Status,Minutes,Condition #,Booked How,Notes
-APT-1101,C-041,Ana Perez (EXAMPLE),Initial consult,2/10/26,Completed,45,CN-201,Phone,
-APT-1102,C-041,Ana Perez (EXAMPLE),Follow-up,9/10/26,Completed,30,CN-201,Phone,
-APT-1103,C-041,Ana Perez (EXAMPLE),Follow-up,16/10/26,Completed,30,CN-201,Phone,
-APT-1104,C-041,Ana Perez (EXAMPLE),Follow-up,23/10/26,Completed,30,CN-201,Online,
-APT-1105,C-041,Ana Perez (EXAMPLE),Follow-up,28/10/26,Completed,30,CN-201,Phone,
-APT-1110,C-042,Tom Chen (EXAMPLE),Initial consult,3/10/26,Completed,45,CN-202,Phone,
-APT-1111,C-042,Tom Chen (EXAMPLE),Follow-up,10/10/26,Completed,30,CN-202,Online,
-APT-1112,C-042,Tom Chen (EXAMPLE),Follow-up,17/10/26,Completed,30,CN-202,Phone,
-APT-1113,C-042,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-202,Phone,
-APT-1114,C-042,Tom Chen (EXAMPLE),Follow-up,30/10/26,Completed,30,CN-202,Online,
-APT-1120,C-044,Ana Perez (EXAMPLE),Initial consult,5/10/26,Completed,45,CN-204,Phone,
-APT-1121,C-044,Ana Perez (EXAMPLE),Follow-up,12/10/26,Completed,30,CN-204,Phone,
-APT-1122,C-044,Rua Singh (EXAMPLE),Massage,19/10/26,Completed,45,CN-204,Phone,
-APT-1123,C-044,Ana Perez (EXAMPLE),Follow-up,29/10/26,Completed,30,CN-204,Online,
-APT-1130,C-048,Tom Chen (EXAMPLE),Initial consult,9/10/26,Completed,45,CN-208,Phone,
-APT-1131,C-048,Tom Chen (EXAMPLE),Follow-up,16/10/26,Completed,30,CN-208,Phone,
-APT-1132,C-048,Jess Ward (EXAMPLE),Clinical pilates,23/10/26,Completed,50,CN-208,Online,
-APT-1133,C-048,Tom Chen (EXAMPLE),Follow-up,2/11/26,Completed,30,CN-208,Phone,
-APT-1140,C-050,Ana Perez (EXAMPLE),Initial consult,11/10/26,Completed,45,CN-210,Online,
-APT-1141,C-050,Ana Perez (EXAMPLE),Follow-up,18/10/26,Completed,30,CN-210,Phone,
-APT-1142,C-050,Ana Perez (EXAMPLE),Follow-up,25/10/26,Completed,30,CN-210,Phone,
-APT-1143,C-050,Ana Perez (EXAMPLE),Follow-up,1/11/26,Completed,30,CN-210,Online,
-APT-1150,C-052,Tom Chen (EXAMPLE),Initial consult,13/10/26,Completed,45,CN-212,Phone,
-APT-1151,C-052,Tom Chen (EXAMPLE),Follow-up,20/10/26,Completed,30,CN-212,Phone,
-APT-1152,C-052,Tom Chen (EXAMPLE),Follow-up,31/10/26,Completed,30,CN-212,Online,
-APT-1160,C-058,Ana Perez (EXAMPLE),Initial consult,19/10/26,Completed,45,CN-218,Walk-in,
-APT-1161,C-058,Ana Perez (EXAMPLE),Follow-up,26/10/26,Completed,30,CN-218,Phone,
-APT-1162,C-058,Ana Perez (EXAMPLE),Follow-up,3/11/26,Completed,30,CN-218,Phone,
-APT-1170,C-046,Jess Ward (EXAMPLE),Clinical pilates,7/10/26,Completed,50,CN-206,Online,
-APT-1171,C-046,Jess Ward (EXAMPLE),Clinical pilates,14/10/26,Completed,50,CN-206,Online,
-APT-1172,C-046,Jess Ward (EXAMPLE),Clinical pilates,21/10/26,Completed,50,CN-206,Online,
-APT-1173,C-046,Jess Ward (EXAMPLE),Clinical pilates,28/10/26,Completed,50,CN-206,Online,
-APT-1180,C-054,Rua Singh (EXAMPLE),Massage,15/10/26,Completed,45,CN-214,Online,
-APT-1181,C-054,Rua Singh (EXAMPLE),Massage,22/10/26,Completed,45,CN-214,Online,
-APT-1182,C-054,Rua Singh (EXAMPLE),Massage,29/10/26,Completed,45,CN-214,Phone,
-APT-1190,C-055,Ana Perez (EXAMPLE),Initial consult,16/10/26,Completed,45,CN-215,Intra,
-APT-1191,C-055,Ana Perez (EXAMPLE),Follow-up,23/10/26,Completed,30,CN-215,Phone,
-APT-1200,C-045,Tom Chen (EXAMPLE),ACC treatment,6/10/26,Completed,30,CN-205,Phone,
-APT-1201,C-045,Tom Chen (EXAMPLE),ACC treatment,13/10/26,Completed,30,CN-205,Phone,
-APT-1210,C-053,Ana Perez (EXAMPLE),ACC treatment,14/10/26,Completed,30,CN-213,Phone,
-APT-1211,C-053,Ana Perez (EXAMPLE),ACC treatment,21/10/26,Completed,30,CN-213,Phone,
-APT-1220,C-059,Tom Chen (EXAMPLE),ACC treatment,20/10/26,Completed,30,CN-219,Phone,
-APT-1301,C-043,Tom Chen (EXAMPLE),Initial consult,4/10/26,Completed,45,CN-203,Online,charge missed at close
-1302,C-043,Tom Chen (EXAMPLE),Follow-up,11/10/26,COMPLETE,30,CN-203,Online,charge missed
-APT-1303,C-043,Tom Chen (EXAMPLE),Follow-up,18/10/26,Completed,30,CN-203,Phone,charge missed
-APT-1304,C-047,Ana Perez (EXAMPLE),Initial consult,8/10/26,Completed,45,CN-207,Phone,charge missed at close
-APT-1305,C-047,Ana Perez (EXAMPLE),Follow-up,15/10/26,complete,30,CN-207,Phone,charge missed
-APT-1306,C-047,Ana Perez (EXAMPLE),Follow-up,22/10/26,Completed,30,CN-207,Online,charge missed
-APT-1307,C-047,Ana Perez (EXAMPLE),Follow-up,29/10/26,Completed,30,CN-207,Phone,charge missed
-APT-1308,C-049,Tom Chen (EXAMPLE),Initial consult,10/10/26,Completed,45,CN-209,Online,charge missed
-APT-1309,C-049,Tom Chen (EXAMPLE),Follow-up,17/10/26,COMPLETE,30,CN-209,Online,charge missed
-APT-1310,C-049,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-209,Phone,charge missed
-APT-1311,C-051,Ana Perez (EXAMPLE),Initial consult,12/10/26,Completed,45,CN-211,Walk-in,charge missed at close
-APT-1312,C-051,Ana Perez (EXAMPLE),Follow-up,19/10/26,Completed,30,CN-211,Phone,charge missed
-APT-1313,C-051,Ana Perez (EXAMPLE),Follow-up,26/10/26,complete,30,CN-211,Phone,charge missed
-APT-1314,C-056,Tom Chen (EXAMPLE),Initial consult,17/10/26,Completed,45,CN-216,Online,charge missed
-APT-1315,C-056,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-216,Online,charge missed
-APT-1316,C-056,Rua Singh (EXAMPLE),Massage,31/10/26,Completed,45,CN-216,Phone,charge missed
-APT-1317,C-057,Ana Perez (EXAMPLE),Initial consult,18/10/26,Completed,45,CN-217,Phone,charge missed
-APT-1318,C-057,Ana Perez (EXAMPLE),Follow-up,25/10/26,COMPLETE,30,CN-217,Phone,charge missed
-APT-1319,C-060,Tom Chen (EXAMPLE),Initial consult,21/10/26,Completed,45,CN-220,Phone,charge missed
-APT-1320,C-060,Tom Chen (EXAMPLE),Follow-up,28/10/26,Completed,30,CN-220,Phone,charge missed
-APT-1321,C-045,Tom Chen (EXAMPLE),ACC treatment,20/10/26,Completed,30,CN-205,Phone,ACC charge not raised
-APT-1322,C-053,Ana Perez (EXAMPLE),ACC treatment,28/10/26,Completed,30,CN-213,Phone,ACC charge not raised
-APT-1323,C-059,Tom Chen (EXAMPLE),ACC treatment,27/10/26,Completed,30,CN-219,Phone,ACC charge not raised
-APT-1401,C-043,Tom Chen (EXAMPLE),Follow-up,25/10/26,DNA,30,CN-203,Online,did not arrive
-APT-1402,C-047,Ana Perez (EXAMPLE),Follow-up,5/11/26,Did Not Arrive,30,CN-207,Phone,
-APT-1403,C-049,Tom Chen (EXAMPLE),Follow-up,31/10/26,DNA,30,CN-209,Online,
-APT-1404,C-051,Ana Perez (EXAMPLE),Follow-up,2/11/26,DNA,30,CN-211,Phone,
-APT-1405,C-056,Tom Chen (EXAMPLE),Follow-up,1/11/26,Did Not Arrive,30,CN-216,Online,
-APT-1406,C-057,Ana Perez (EXAMPLE),Follow-up,1/11/26,DNA,30,CN-217,Phone,
-APT-1407,C-060,Tom Chen (EXAMPLE),Follow-up,4/11/26,DNA,30,CN-220,Phone,
-APT-1408,C-043,Tom Chen (EXAMPLE),Follow-up,1/11/26,Cancelled,30,CN-203,Online,late cancel
-APT-1409,C-049,Tom Chen (EXAMPLE),Follow-up,4/11/26,Cancel,30,CN-209,Phone,
-APT-1410,C-046,Jess Ward (EXAMPLE),Clinical pilates,4/11/26,Cancelled,50,CN-206,Online,
-APT-1411,C-054,Rua Singh (EXAMPLE),Massage,5/11/26,DNA,45,CN-214,Phone,
-APT-1501,C-043,Tom Chen (EXAMPLE),Follow-up,8/10/26,Incomplete exam,30,CN-203,Phone,notes not finished
-APT-1502,C-047,Ana Perez (EXAMPLE),Follow-up,12/10/26,Incomplete,30,CN-207,Phone,exam not closed
-APT-1503,C-051,Ana Perez (EXAMPLE),Follow-up,15/10/26,Incomplete exam,30,CN-211,Walk-in,
-APT-1504,C-057,Ana Perez (EXAMPLE),Initial consult,22/10/26,Incomplete exam,45,CN-217,Phone,
-APT-1601,C-048,Tom Chen (EXAMPLE),Orthotics (product),16/10/26,Completed,15,CN-208,Phone,
-APT-1701,C-049,Tom Chen (EXAMPLE),Follow-up,3/11/26,Completed,30,,Phone,condition not attached — SYNTHETIC
-APT-1702,C-061,Ana Perez (EXAMPLE),Initial consult,4/11/26,Did Not Arrive,45,,Online,did not arrive — SYNTHETIC
-APT-1323,C-053,Ana Perez (EXAMPLE),ACC treatment,4/11/26,DNA,30,CN-213,Phone,missed quad-strength session — SYNTHETIC
+Appt #,Client Code,Practitioner,Service,Date,Status,Minutes,Condition #,Booked How,Notes,Site
+APT-1101,C-041,Ana Perez (EXAMPLE),Initial consult,2/10/26,Completed,45,CN-201,Phone,,Ponsonby (EXAMPLE)
+APT-1102,C-041,Ana Perez (EXAMPLE),Follow-up,9/10/26,Completed,30,CN-201,Phone,,Ponsonby (EXAMPLE)
+APT-1103,C-041,Ana Perez (EXAMPLE),Follow-up,16/10/26,Completed,30,CN-201,Phone,,Ponsonby (EXAMPLE)
+APT-1104,C-041,Ana Perez (EXAMPLE),Follow-up,23/10/26,Completed,30,CN-201,Online,,Ponsonby (EXAMPLE)
+APT-1105,C-041,Ana Perez (EXAMPLE),Follow-up,28/10/26,Completed,30,CN-201,Phone,,Ponsonby (EXAMPLE)
+APT-1110,C-042,Tom Chen (EXAMPLE),Initial consult,3/10/26,Completed,45,CN-202,Phone,,Mount Maunganui (EXAMPLE)
+APT-1111,C-042,Tom Chen (EXAMPLE),Follow-up,10/10/26,Completed,30,CN-202,Online,,Ponsonby (EXAMPLE)
+APT-1112,C-042,Tom Chen (EXAMPLE),Follow-up,17/10/26,Completed,30,CN-202,Phone,,Ponsonby (EXAMPLE)
+APT-1113,C-042,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-202,Phone,,Mount Maunganui (EXAMPLE)
+APT-1114,C-042,Tom Chen (EXAMPLE),Follow-up,30/10/26,Completed,30,CN-202,Online,,Mount Maunganui (EXAMPLE)
+APT-1120,C-044,Ana Perez (EXAMPLE),Initial consult,5/10/26,Completed,45,CN-204,Phone,,Ponsonby (EXAMPLE)
+APT-1121,C-044,Ana Perez (EXAMPLE),Follow-up,12/10/26,Completed,30,CN-204,Phone,,Ponsonby (EXAMPLE)
+APT-1122,C-044,Rua Singh (EXAMPLE),Massage,19/10/26,Completed,45,CN-204,Phone,,Ponsonby (EXAMPLE)
+APT-1123,C-044,Ana Perez (EXAMPLE),Follow-up,29/10/26,Completed,30,CN-204,Online,,Ponsonby (EXAMPLE)
+APT-1130,C-048,Tom Chen (EXAMPLE),Initial consult,9/10/26,Completed,45,CN-208,Phone,,Mount Maunganui (EXAMPLE)
+APT-1131,C-048,Tom Chen (EXAMPLE),Follow-up,16/10/26,Completed,30,CN-208,Phone,,Mount Maunganui (EXAMPLE)
+APT-1132,C-048,Jess Ward (EXAMPLE),Clinical pilates,23/10/26,Completed,50,CN-208,Online,,Bondi (EXAMPLE)
+APT-1133,C-048,Tom Chen (EXAMPLE),Follow-up,2/11/26,Completed,30,CN-208,Phone,,Mount Maunganui (EXAMPLE)
+APT-1140,C-050,Ana Perez (EXAMPLE),Initial consult,11/10/26,Completed,45,CN-210,Online,,Ponsonby (EXAMPLE)
+APT-1141,C-050,Ana Perez (EXAMPLE),Follow-up,18/10/26,Completed,30,CN-210,Phone,,Ponsonby (EXAMPLE)
+APT-1142,C-050,Ana Perez (EXAMPLE),Follow-up,25/10/26,Completed,30,CN-210,Phone,,Ponsonby (EXAMPLE)
+APT-1143,C-050,Ana Perez (EXAMPLE),Follow-up,1/11/26,Completed,30,CN-210,Online,,Ponsonby (EXAMPLE)
+APT-1150,C-052,Tom Chen (EXAMPLE),Initial consult,13/10/26,Completed,45,CN-212,Phone,,Mount Maunganui (EXAMPLE)
+APT-1151,C-052,Tom Chen (EXAMPLE),Follow-up,20/10/26,Completed,30,CN-212,Phone,,Mount Maunganui (EXAMPLE)
+APT-1152,C-052,Tom Chen (EXAMPLE),Follow-up,31/10/26,Completed,30,CN-212,Online,,Mount Maunganui (EXAMPLE)
+APT-1160,C-058,Ana Perez (EXAMPLE),Initial consult,19/10/26,Completed,45,CN-218,Walk-in,,Ponsonby (EXAMPLE)
+APT-1161,C-058,Ana Perez (EXAMPLE),Follow-up,26/10/26,Completed,30,CN-218,Phone,,Ponsonby (EXAMPLE)
+APT-1162,C-058,Ana Perez (EXAMPLE),Follow-up,3/11/26,Completed,30,CN-218,Phone,,Ponsonby (EXAMPLE)
+APT-1170,C-046,Jess Ward (EXAMPLE),Clinical pilates,7/10/26,Completed,50,CN-206,Online,,Bondi (EXAMPLE)
+APT-1171,C-046,Jess Ward (EXAMPLE),Clinical pilates,14/10/26,Completed,50,CN-206,Online,,Bondi (EXAMPLE)
+APT-1172,C-046,Jess Ward (EXAMPLE),Clinical pilates,21/10/26,Completed,50,CN-206,Online,,Bondi (EXAMPLE)
+APT-1173,C-046,Jess Ward (EXAMPLE),Clinical pilates,28/10/26,Completed,50,CN-206,Online,,Bondi (EXAMPLE)
+APT-1180,C-054,Rua Singh (EXAMPLE),Massage,15/10/26,Completed,45,CN-214,Online,,Ponsonby (EXAMPLE)
+APT-1181,C-054,Rua Singh (EXAMPLE),Massage,22/10/26,Completed,45,CN-214,Online,,Ponsonby (EXAMPLE)
+APT-1182,C-054,Rua Singh (EXAMPLE),Massage,29/10/26,Completed,45,CN-214,Phone,,Ponsonby (EXAMPLE)
+APT-1190,C-055,Ana Perez (EXAMPLE),Initial consult,16/10/26,Completed,45,CN-215,Intra,,Ponsonby (EXAMPLE)
+APT-1191,C-055,Ana Perez (EXAMPLE),Follow-up,23/10/26,Completed,30,CN-215,Phone,,Ponsonby (EXAMPLE)
+APT-1200,C-045,Tom Chen (EXAMPLE),ACC treatment,6/10/26,Completed,30,CN-205,Phone,,Mount Maunganui (EXAMPLE)
+APT-1201,C-045,Tom Chen (EXAMPLE),ACC treatment,13/10/26,Completed,30,CN-205,Phone,,Mount Maunganui (EXAMPLE)
+APT-1210,C-053,Ana Perez (EXAMPLE),ACC treatment,14/10/26,Completed,30,CN-213,Phone,,Ponsonby (EXAMPLE)
+APT-1211,C-053,Ana Perez (EXAMPLE),ACC treatment,21/10/26,Completed,30,CN-213,Phone,,Ponsonby (EXAMPLE)
+APT-1220,C-059,Tom Chen (EXAMPLE),ACC treatment,20/10/26,Completed,30,CN-219,Phone,,Mount Maunganui (EXAMPLE)
+APT-1301,C-043,Tom Chen (EXAMPLE),Initial consult,4/10/26,Completed,45,CN-203,Online,charge missed at close,Mount Maunganui (EXAMPLE)
+1302,C-043,Tom Chen (EXAMPLE),Follow-up,11/10/26,COMPLETE,30,CN-203,Online,charge missed,Mount Maunganui (EXAMPLE)
+APT-1303,C-043,Tom Chen (EXAMPLE),Follow-up,18/10/26,Completed,30,CN-203,Phone,charge missed,Mount Maunganui (EXAMPLE)
+APT-1304,C-047,Ana Perez (EXAMPLE),Initial consult,8/10/26,Completed,45,CN-207,Phone,charge missed at close,Ponsonby (EXAMPLE)
+APT-1305,C-047,Ana Perez (EXAMPLE),Follow-up,15/10/26,complete,30,CN-207,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1306,C-047,Ana Perez (EXAMPLE),Follow-up,22/10/26,Completed,30,CN-207,Online,charge missed,Ponsonby (EXAMPLE)
+APT-1307,C-047,Ana Perez (EXAMPLE),Follow-up,29/10/26,Completed,30,CN-207,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1308,C-049,Tom Chen (EXAMPLE),Initial consult,10/10/26,Completed,45,CN-209,Online,charge missed,Mount Maunganui (EXAMPLE)
+APT-1309,C-049,Tom Chen (EXAMPLE),Follow-up,17/10/26,COMPLETE,30,CN-209,Online,charge missed,Mount Maunganui (EXAMPLE)
+APT-1310,C-049,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-209,Phone,charge missed,Mount Maunganui (EXAMPLE)
+APT-1311,C-051,Ana Perez (EXAMPLE),Initial consult,12/10/26,Completed,45,CN-211,Walk-in,charge missed at close,Ponsonby (EXAMPLE)
+APT-1312,C-051,Ana Perez (EXAMPLE),Follow-up,19/10/26,Completed,30,CN-211,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1313,C-051,Ana Perez (EXAMPLE),Follow-up,26/10/26,complete,30,CN-211,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1314,C-056,Tom Chen (EXAMPLE),Initial consult,17/10/26,Completed,45,CN-216,Online,charge missed,Mount Maunganui (EXAMPLE)
+APT-1315,C-056,Tom Chen (EXAMPLE),Follow-up,24/10/26,Completed,30,CN-216,Online,charge missed,Mount Maunganui (EXAMPLE)
+APT-1316,C-056,Rua Singh (EXAMPLE),Massage,31/10/26,Completed,45,CN-216,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1317,C-057,Ana Perez (EXAMPLE),Initial consult,18/10/26,Completed,45,CN-217,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1318,C-057,Ana Perez (EXAMPLE),Follow-up,25/10/26,COMPLETE,30,CN-217,Phone,charge missed,Ponsonby (EXAMPLE)
+APT-1319,C-060,Tom Chen (EXAMPLE),Initial consult,21/10/26,Completed,45,CN-220,Phone,charge missed,Mount Maunganui (EXAMPLE)
+APT-1320,C-060,Tom Chen (EXAMPLE),Follow-up,28/10/26,Completed,30,CN-220,Phone,charge missed,Mount Maunganui (EXAMPLE)
+APT-1321,C-045,Tom Chen (EXAMPLE),ACC treatment,20/10/26,Completed,30,CN-205,Phone,ACC charge not raised,Mount Maunganui (EXAMPLE)
+APT-1322,C-053,Ana Perez (EXAMPLE),ACC treatment,28/10/26,Completed,30,CN-213,Phone,ACC charge not raised,Ponsonby (EXAMPLE)
+APT-1323,C-059,Tom Chen (EXAMPLE),ACC treatment,27/10/26,Completed,30,CN-219,Phone,ACC charge not raised,Mount Maunganui (EXAMPLE)
+APT-1401,C-043,Tom Chen (EXAMPLE),Follow-up,25/10/26,DNA,30,CN-203,Online,did not arrive,Mount Maunganui (EXAMPLE)
+APT-1402,C-047,Ana Perez (EXAMPLE),Follow-up,5/11/26,Did Not Arrive,30,CN-207,Phone,,Ponsonby (EXAMPLE)
+APT-1403,C-049,Tom Chen (EXAMPLE),Follow-up,31/10/26,DNA,30,CN-209,Online,,Mount Maunganui (EXAMPLE)
+APT-1404,C-051,Ana Perez (EXAMPLE),Follow-up,2/11/26,DNA,30,CN-211,Phone,,Ponsonby (EXAMPLE)
+APT-1405,C-056,Tom Chen (EXAMPLE),Follow-up,1/11/26,Did Not Arrive,30,CN-216,Online,,Mount Maunganui (EXAMPLE)
+APT-1406,C-057,Ana Perez (EXAMPLE),Follow-up,1/11/26,DNA,30,CN-217,Phone,,Ponsonby (EXAMPLE)
+APT-1407,C-060,Tom Chen (EXAMPLE),Follow-up,4/11/26,DNA,30,CN-220,Phone,,Mount Maunganui (EXAMPLE)
+APT-1408,C-043,Tom Chen (EXAMPLE),Follow-up,1/11/26,Cancelled,30,CN-203,Online,late cancel,Mount Maunganui (EXAMPLE)
+APT-1409,C-049,Tom Chen (EXAMPLE),Follow-up,4/11/26,Cancel,30,CN-209,Phone,,Mount Maunganui (EXAMPLE)
+APT-1410,C-046,Jess Ward (EXAMPLE),Clinical pilates,4/11/26,Cancelled,50,CN-206,Online,,Bondi (EXAMPLE)
+APT-1411,C-054,Rua Singh (EXAMPLE),Massage,5/11/26,DNA,45,CN-214,Phone,,Ponsonby (EXAMPLE)
+APT-1501,C-043,Tom Chen (EXAMPLE),Follow-up,8/10/26,Incomplete exam,30,CN-203,Phone,notes not finished,Mount Maunganui (EXAMPLE)
+APT-1502,C-047,Ana Perez (EXAMPLE),Follow-up,12/10/26,Incomplete,30,CN-207,Phone,exam not closed,Ponsonby (EXAMPLE)
+APT-1503,C-051,Ana Perez (EXAMPLE),Follow-up,15/10/26,Incomplete exam,30,CN-211,Walk-in,,Ponsonby (EXAMPLE)
+APT-1504,C-057,Ana Perez (EXAMPLE),Initial consult,22/10/26,Incomplete exam,45,CN-217,Phone,,Ponsonby (EXAMPLE)
+APT-1601,C-048,Tom Chen (EXAMPLE),Orthotics (product),16/10/26,Completed,15,CN-208,Phone,,Mount Maunganui (EXAMPLE)
+APT-1701,C-049,Tom Chen (EXAMPLE),Follow-up,3/11/26,Completed,30,,Phone,condition not attached — SYNTHETIC,Mount Maunganui (EXAMPLE)
+APT-1702,C-061,Ana Perez (EXAMPLE),Initial consult,4/11/26,Did Not Arrive,45,,Online,did not arrive — SYNTHETIC,Ponsonby (EXAMPLE)
+APT-1323,C-053,Ana Perez (EXAMPLE),ACC treatment,4/11/26,DNA,30,CN-213,Phone,missed quad-strength session — SYNTHETIC,Ponsonby (EXAMPLE)
