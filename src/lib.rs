@@ -7,11 +7,13 @@ pub mod error;
 pub mod ingest;
 pub mod parse;
 pub mod pathway;
+pub mod rollup;
 pub mod star;
 
 use crate::analyze::Analysis;
 use crate::error::Result;
 use crate::pathway::Pathway;
+use crate::rollup::Capability;
 use crate::star::Star;
 use chrono::NaiveDate;
 use serde::Serialize;
@@ -25,6 +27,8 @@ pub struct Report {
     pub analysis: Analysis,
     pub star: Star,
     pub pathway: Pathway,
+    /// Who delivered what against what they are able to deliver.
+    pub capability: Capability,
 }
 
 pub fn as_of_default() -> NaiveDate {
@@ -42,7 +46,15 @@ pub fn run_example(root: &Path) -> Result<Report> {
 pub fn run_dirs(raw_dir: &Path, fees_path: &Path, as_of: NaiveDate) -> Result<Report> {
     let raw = ingest::load_dir(raw_dir)?;
     let fees = ingest::load_fees(fees_path)?;
-    let star = star::build(&raw, &fees, as_of);
+    let mut star = star::build(&raw, &fees, as_of);
+    let ref_dir = fees_path.parent().unwrap_or(raw_dir);
+    star::apply_taxonomies(
+        &mut star,
+        ingest::load_optional(&ref_dir.join("sites.csv"), "sites")?.as_ref(),
+        ingest::load_optional(&ref_dir.join("service_taxonomy.csv"), "service_taxonomy")?.as_ref(),
+        ingest::load_optional(&raw_dir.join("practitioner_skills.csv"), "practitioner_skills")?.as_ref(),
+    );
+    let capability = rollup::capability(&star);
     let analysis = analyze::analyse(&star, as_of);
     let loop_dir = if raw_dir.join("loop_cases.csv").exists() {
         raw_dir.to_path_buf()
@@ -60,6 +72,7 @@ pub fn run_dirs(raw_dir: &Path, fees_path: &Path, as_of: NaiveDate) -> Result<Re
         analysis,
         star,
         pathway,
+        capability,
     })
 }
 

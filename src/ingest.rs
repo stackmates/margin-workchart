@@ -101,3 +101,12 @@ pub fn load_fees(path: &Path) -> Result<HashMap<String, i64>> {
     }
     Ok(map)
 }
+
+/// Read an optional CSV (a reference table or a practice-maintained table) if it exists.
+pub fn load_optional(path: &Path, name: &str) -> Result<Option<RawTable>> {
+    if path.exists() {
+        Ok(Some(read_csv_as_text(path, name)?))
+    } else {
+        Ok(None)
+    }
+}

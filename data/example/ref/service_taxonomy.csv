@@ -1,0 +1,7 @@
+service,modality,domain
+Initial consult,Physiotherapy assessment,Physiotherapy
+Follow-up,Physiotherapy hands-on treatment,Physiotherapy
+ACC treatment,Physiotherapy hands-on treatment,Physiotherapy
+Massage,Remedial massage,Soft tissue
+Clinical pilates,Clinical pilates class,Exercise and movement
+Orthotics (product),Orthotic prescription,Products

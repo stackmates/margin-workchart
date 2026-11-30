@@ -11,6 +11,7 @@ SELECT
   TRY_CAST(trim("Minutes") AS INTEGER) AS minutes,
   trim("Booked How") AS booked_how,
   trim("Notes") AS notes,
+  NULLIF(trim("Site"), '') AS site_key,
   _source_file,
   _row_hash
 FROM raw_appointments;

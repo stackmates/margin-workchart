@@ -5,6 +5,7 @@ SELECT
   a.client_key,
   a.practitioner_key,
   a.service_key,
+  COALESCE(a.site_key, p.home_site, 'Unassigned') AS site_key,
   a.condition_key,
   a.appt_date AS date,
   a.status,

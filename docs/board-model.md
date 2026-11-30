@@ -24,6 +24,9 @@ The board is a Better Practice (allied-health clinic) analysis system. The engin
 | 2807:856, 482:1915, 482:1973 | Accounting / Xero / receivables | `fact_invoice` |
 | 2807:847 | Xero (Accounting & HR) | practitioner hourly cost on `dim_practitioner`; labour on each appointment |
 | 2807:852 | BETTER PRACTICE OLAP SCHEMA | the star itself |
+| not yet on the board | Place roll-up: site → town → region → country (Gensolve-style multi-site KPI analysis) | `dim_site`, `site_key` on `fact_appointment`, `home_site` on `dim_practitioner` |
+| not yet on the board | Service roll-up: service → modality → domain | `modality`, `domain` on `dim_service` |
+| META - SKILLS tab (0–6) in the better practice community-space workbook | What each practitioner is able to deliver | `bridge_practitioner_service`; bookings below level 3 or unrecorded are flagged |
 
 ## Flows
 
